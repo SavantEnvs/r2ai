@@ -1,0 +1,2 @@
+intro TOOL: r2cmd {"command":"i"}
+TOOL: r2cmd

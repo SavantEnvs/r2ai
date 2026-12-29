@@ -1,0 +1,1 @@
+{"choices":[{"message":{"role":"assistant","content":"x","reasoning_content":"why","tool_calls":[{"id":"first","function":{"name":"r2cmd","arguments":"{\"command\":\"?e fixture_a\"}"}},{"id":"second","function":{"name":"r2cmd","arguments":{"command":"?e b"}}},{"function":{"name":"r2cmd"}}]}}],"usage":{"prompt_tokens":1031,"completion_tokens":4,"total_tokens":1035}}

@@ -1,0 +1,9 @@
+project: savantenvs/r2ai
+target: fuzz_openai
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_openai/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_openai
+    libfuzzer: true
+    timeout: 5

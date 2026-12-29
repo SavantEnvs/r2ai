@@ -1,0 +1,1 @@
+{"message":{"role":"assistant","thinking":"t","tool_calls":[{"function":{"name":"r2cmd","arguments":{"command":"?e fixture_a"}}},{"function":{"name":"r2cmd","arguments":{"command":"?e fixture_b"}}}]},"prompt_eval_count":5,"eval_count":6}

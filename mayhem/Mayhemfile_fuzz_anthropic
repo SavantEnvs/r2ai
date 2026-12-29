@@ -1,0 +1,9 @@
+project: savantenvs/r2ai
+target: fuzz_anthropic
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_anthropic/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_anthropic
+    libfuzzer: true
+    timeout: 5

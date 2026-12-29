@@ -1,0 +1,1 @@
+{"content":[{"type":"text","text":"a"},{"type":"thinking","thinking":"t"},{"type":"text"},{"type":"unknown","x":1},{"text":"notype"},{"type":"tool_use","name":"n"},{"type":"tool_use","id":"i"},{"type":"thinking","signature":"s"}],"usage":{"input_tokens":5}}

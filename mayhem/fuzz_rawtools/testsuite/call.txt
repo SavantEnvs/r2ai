@@ -1,0 +1,2 @@
+Sure, I will check.
+TOOL: r2cmd {"command": "pdf @ main"}

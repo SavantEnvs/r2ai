@@ -1,0 +1,1 @@
+{"id":"msg_2","type":"message","role":"assistant","content":[{"type":"thinking","thinking":"step 1\nstep 2","signature":"EqQBCkYI"},{"type":"redacted_thinking","data":"EmwKAhgB"}],"stop_reason":"end_turn","usage":{"input_tokens":1,"output_tokens":2,"cache_read_input_tokens":3}}

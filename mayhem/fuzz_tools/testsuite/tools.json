@@ -1,0 +1,1 @@
+[{"type":"function","function":{"name":"lookup_note","description":"Find a note","parameters":{"type":"object","properties":{"title":{"type":"string"}},"required":["title"]}}},{"type":"function","function":{"name":"ping"}}]
